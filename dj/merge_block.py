@@ -1,3 +1,6 @@
+from dotenv import load_dotenv
+load_dotenv()
+
 #!/usr/bin/env python3
 # dj_merge_block_whisperx.py
 # WhisperX 출력 기반 블록 병합 (Predicted_Label 기준)

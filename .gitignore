@@ -17,3 +17,12 @@ env/
 
 # OS
 .DS_Store
+data_sample/
+results_mbc/
+logs/
+ad_panako_*.csv
+*.mp3
+*.wav
+*.m4a
+__pycache__/
+ad_refs/

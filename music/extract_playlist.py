@@ -1,3 +1,6 @@
+from dotenv import load_dotenv
+load_dotenv()
+
 import pandas as pd
 import sys
 import os
@@ -35,10 +38,11 @@ def get_openai_client(config):
 def load_data(channel, date_str):
     """Load full blocks and detected music intervals"""
     channel_lower = channel.lower()
-    base_path = os.path.join(OUTPUT_DIR, channel_lower, date_str)
+    base_path = os.path.join(OUTPUT_DIR, date_str, "transcript")
+    date_root = os.path.join(OUTPUT_DIR, date_str)
     
     blocks_path = os.path.join(base_path, f"{date_str}-blocks.csv")
-    selection_path = os.path.join(base_path, f"{date_str}-selection_music.csv")
+    selection_path = os.path.join(date_root, f"{date_str}-selection_music.csv")
     
     if not os.path.exists(blocks_path):
         print(f"❌ Full blocks CSV not found: {blocks_path}")
@@ -163,7 +167,7 @@ def process_playlist(channel, date_str):
     return results
 
 def save_output(channel, date_str, playlist):
-    save_dir = os.path.join(OUTPUT_DIR, channel.lower(), date_str)
+    save_dir = os.path.join(OUTPUT_DIR, date_str, "transcript")
     os.makedirs(save_dir, exist_ok=True)
     
     pd.DataFrame(playlist).to_csv(os.path.join(save_dir, f"{date_str}-playlist.csv"), index=False, encoding='utf-8-sig')

@@ -1,3 +1,6 @@
+from dotenv import load_dotenv
+load_dotenv()
+
 import re
 import pandas as pd
 import argparse
@@ -11,8 +14,13 @@ CROSS_MATCH_THRESHOLD = 3600
 
 
 def extract_query_start(query_path: str) -> float:
-    match = re.search(r"clip_\d+_(\d+)\.mp3", str(query_path))
-    return int(match.group(1)) / 1000.0 if match else 0.0
+    # monitor 형식: "20260603.mp3-0.0_25.0"
+    m = re.search(r"-([\d.]+)_[\d.]+", str(query_path).strip())
+    if m:
+        return float(m.group(1))
+    # query 형식: "clip_000031_093000.mp3"
+    m = re.search(r"clip_\d+_(\d+)\.mp3", str(query_path).strip())
+    return int(m.group(1)) / 1000.0 if m else 0.0
 
 
 def is_overlapping(a_start, a_stop, b_start, b_stop):
@@ -21,7 +29,7 @@ def is_overlapping(a_start, a_stop, b_start, b_stop):
 
 def find_non_overlapping_scores(sorted_cluster, cluster_id):
     non_overlapping = []
-    used_intervals  = [] 
+    used_intervals  = []
     for row in sorted_cluster:
         q_start = row["_query_start"]
         q_stop  = row["_query_stop"]
@@ -85,7 +93,29 @@ def find_high_scores_in_clusters(data, gap_threshold):
 
 
 def main(input_file, score_threshold, opening_filter, gap_threshold):
-    data = pd.read_csv(input_file)
+    # Panako CSV 형식 처리 (세미콜론 구분자, 컬럼명 공백 제거, null 매칭 제거)
+    # 첫 줄이 "Processing N queries..." 이므로 'Index'로 시작하는 헤더 줄을 찾아 skip
+    with open(input_file) as f:
+        lines = f.readlines()
+    header_idx = next(i for i, l in enumerate(lines) if l.strip().startswith('Index'))
+    data = pd.read_csv(input_file, sep=';', skiprows=header_idx)
+    data.columns = data.columns.str.strip()
+    data = data.rename(columns={
+        'Query path': 'Query Path',
+        'Match start (s)': 'Match Start',
+        'Match stop (s)': 'Match Stop',
+        'Match score': 'Match Score',
+        'Match path': 'Match path',
+        ' Match start (s)': 'Match Start',
+        ' Match stop (s)': 'Match Stop',
+        ' Match score': 'Match Score',
+        ' Match path': 'Match path',
+        'Query start (s)': '_query_start_direct',
+        ' Query start (s)': '_query_start_direct',
+    })
+    data = data[data['Match path'].str.strip() != 'null']
+    data = data.reset_index(drop=True)
+
     print(f"\n📂 입력: {input_file}")
     print(f"   원본 매칭 수: {len(data)}개")
     print(f"   설정: score_threshold={score_threshold}, "

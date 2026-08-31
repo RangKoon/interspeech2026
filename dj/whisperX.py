@@ -1,3 +1,11 @@
+from dotenv import load_dotenv
+load_dotenv()
+
+
+# Fix pyannote compatibility with newer huggingface_hub
+import huggingface_hub as _hfh; _orig = _hfh.hf_hub_download
+def _patched(*a, **kw): kw["token"] = kw.pop("use_auth_token", kw.get("token")); return _orig(*a, **kw)
+_hfh.hf_hub_download = _patched
 #!/usr/bin/env python3
 import whisperx
 from whisperx.diarize import DiarizationPipeline
@@ -69,7 +77,7 @@ if not os.path.exists(AUDIO_FILE):
 # WhisperX 실행
 # ============================================================
 device = "cuda"
-batch_size = 32
+batch_size = 64
 compute_type = "float16"
 
 print(f"🚀 [A6000] Loading WhisperX large-v3 for: {DATE}")
@@ -83,7 +91,7 @@ model_a, metadata = whisperx.load_align_model(language_code="ko", device=device)
 result = whisperx.align(result["segments"], model_a, metadata, audio, device, return_char_alignments=False)
 
 print("⏳ Diarizing speakers...")
-diarize_model = DiarizationPipeline(token=HF_TOKEN, device=device)
+diarize_model = DiarizationPipeline(use_auth_token=HF_TOKEN, device=device)
 diarize_segments = diarize_model(audio)
 final_result = whisperx.assign_word_speakers(diarize_segments, result)
 

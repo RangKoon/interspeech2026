@@ -1,3 +1,6 @@
+from dotenv import load_dotenv
+load_dotenv()
+
 #!/usr/bin/env python3
 """
 DJ/GUEST 블록 요약 벤치마크 - OpenAI 요약 + 수동 채점용 CSV 출력

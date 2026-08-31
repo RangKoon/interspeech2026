@@ -1,22 +1,32 @@
+from dotenv import load_dotenv
+load_dotenv()
+
 import argparse
 import os
 import subprocess
 from os.path import join, exists
 
-
-BASE_DIR_ROOT = "/mnt/home_dnlab/sypark/radio2"
+RADIO_DATA_ROOT = os.environ.get("RADIO_DATA_ROOT", "/mnt/home_dnlab/sypark/radio2")
 
 BROADCASTER_CONFIG = {
+    "kbs": {
+        "base_dir": RADIO_DATA_ROOT,
+        "clips_dir": "clips_kbs",
+    },
     "baechulsu": {
-        "base_dir": join(BASE_DIR_ROOT, "baechulsu"),
+        "base_dir": join(RADIO_DATA_ROOT, "baechulsu"),
         "clips_dir": "clips_baechulsu",
     },
     "movie": {
-        "base_dir": join(BASE_DIR_ROOT, "movie"),
+        "base_dir": join(RADIO_DATA_ROOT, "movie"),
         "clips_dir": "clips_movie",
     },
+        "mbc": {
+        "base_dir": RADIO_DATA_ROOT,
+        "clips_dir": "clips_mbc",
+    },
     "noon": {
-        "base_dir": join(BASE_DIR_ROOT, "noon"),
+        "base_dir": join(RADIO_DATA_ROOT, "noon"),
         "clips_dir": "clips_noon",
     },
 }
@@ -67,8 +77,8 @@ if __name__ == "__main__":
     )
     parser.add_argument(
         "broadcaster", type=str,
-        choices=["baechulsu", "movie", "noon"],
-        help="Broadcaster name (baechulsu=MBC, movie=SBS, noon=KBS)"
+        choices=["kbs", "baechulsu", "movie", "noon", "mbc"],
+        help="Broadcaster name"
     )
     parser.add_argument(
         "date", type=str,
