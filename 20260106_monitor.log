@@ -1,0 +1,1810 @@
+[main] INFO org.reflections.Reflections - Reflections took 30 ms to scan 1 urls, producing 3 keys and 23 values
+Sep 23, 2026 6:43:39 AM be.tarsos.dsp.io.PipeDecoder <init>
+INFO: found ffmpeg on the path (/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/venv/bin:/NHNHOME/WORKSPACE/26moe002_H/mhjin/jdk-17.0.11+9/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/local/cuda/bin:/usr/lib/code-server/lib/vscode/bin/remote-cli:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/local/cuda/bin:/usr/local/lib/python3.12/dist-packages/torch_tensorrt/bin:/usr/local/nvidia/bin:/usr/local/cuda/bin:/usr/local/mpi/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/local/ucx/bin:/opt/amazon/efa/bin:/opt/tensorrt/bin:/snap/bin:/opt/mellanox/doca/tools/:/home/bk-cnu/.local/bin:/home/bk-cnu/bin:/usr/local/cuda/bin). Will use ffmpeg for decoding media files.
+[main] INFO org.reflections.Reflections - Reflections took 9 ms to scan 1 urls, producing 5 keys and 14 values
+Sep 23, 2026 6:43:39 AM be.panako.strategy.olaf.OlafStrategy <init>
+INFO: Using OlafStorageKV storage with caching front.
+Sep 23, 2026 6:43:39 AM be.panako.cli.Panako actuallyReallyStartApplication
+INFO: Starting Panako application monitor with 1 arguments
+Sep 23, 2026 6:43:39 AM be.panako.util.AudioFileUtils audioFileDurationInSeconds
+INFO: Executed external command 'ffprobe -i "/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3" -v quiet -show_entries format=duration -hide_banner -of default=noprint_wrappers=1:nokey=1' to find duration of 7205.956
+Sep 23, 2026 6:43:39 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 873 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 0.000 sec, stop: 25.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:39 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 869 prints, 869 matches in 8.00 ms 
+
+Sep 23, 2026 6:43:39 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 799 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 20.000 sec, stop: 45.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:39 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 792 prints, 792 matches in 3.00 ms 
+
+Sep 23, 2026 6:43:39 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 803 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 40.000 sec, stop: 65.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:39 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 803 prints, 803 matches in 2.00 ms 
+
+Sep 23, 2026 6:43:39 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 798 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 60.000 sec, stop: 85.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:39 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 797 prints, 797 matches in 2.00 ms 
+
+Sep 23, 2026 6:43:39 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 810 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 80.000 sec, stop: 105.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:39 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 810 prints, 810 matches in 2.00 ms 
+
+Sep 23, 2026 6:43:39 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1077 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 100.000 sec, stop: 125.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:39 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1071 prints, 1071 matches in 3.00 ms 
+
+Sep 23, 2026 6:43:40 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 855 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 120.000 sec, stop: 145.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:40 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 855 prints, 855 matches in 2.00 ms 
+
+Sep 23, 2026 6:43:40 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1168 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 140.000 sec, stop: 165.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:40 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1168 prints, 1168 matches in 3.00 ms 
+
+Sep 23, 2026 6:43:40 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1097 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 160.000 sec, stop: 185.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:40 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1097 prints, 1097 matches in 3.00 ms 
+
+Sep 23, 2026 6:43:40 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 761 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 180.000 sec, stop: 205.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:40 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 760 prints, 760 matches in 2.00 ms 
+
+Sep 23, 2026 6:43:40 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 887 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 200.000 sec, stop: 225.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:40 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 887 prints, 887 matches in 2.00 ms 
+
+Sep 23, 2026 6:43:40 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 654 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 220.000 sec, stop: 245.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:40 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 654 prints, 654 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:40 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 639 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 240.000 sec, stop: 265.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:40 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 639 prints, 639 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:40 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1301 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 260.000 sec, stop: 285.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:40 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1298 prints, 1298 matches in 3.00 ms 
+
+Sep 23, 2026 6:43:40 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 812 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 280.000 sec, stop: 305.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:40 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 812 prints, 812 matches in 2.00 ms 
+
+Sep 23, 2026 6:43:40 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 955 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 300.000 sec, stop: 325.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:40 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 955 prints, 955 matches in 2.00 ms 
+
+Sep 23, 2026 6:43:40 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1145 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 320.000 sec, stop: 345.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:40 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1144 prints, 1144 matches in 2.00 ms 
+
+Sep 23, 2026 6:43:40 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1202 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 340.000 sec, stop: 365.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:40 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1202 prints, 1202 matches in 2.00 ms 
+
+Sep 23, 2026 6:43:40 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1252 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 360.000 sec, stop: 385.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:40 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1251 prints, 1251 matches in 2.00 ms 
+
+Sep 23, 2026 6:43:40 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 583 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 380.000 sec, stop: 405.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:40 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 583 prints, 583 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:40 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 716 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 400.000 sec, stop: 425.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:40 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 716 prints, 716 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:40 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1048 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 420.000 sec, stop: 445.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:40 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1048 prints, 1048 matches in 2.00 ms 
+
+Sep 23, 2026 6:43:40 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1097 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 440.000 sec, stop: 465.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:40 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1096 prints, 1096 matches in 2.00 ms 
+
+Sep 23, 2026 6:43:40 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 815 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 460.000 sec, stop: 485.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:40 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 815 prints, 815 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:40 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 787 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 480.000 sec, stop: 505.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:40 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 786 prints, 786 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:40 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 808 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 500.000 sec, stop: 525.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:40 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 808 prints, 808 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:40 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 647 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 520.000 sec, stop: 545.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:40 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 647 prints, 647 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:40 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 513 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 540.000 sec, stop: 565.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:40 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 513 prints, 513 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:40 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 613 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 560.000 sec, stop: 585.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:40 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 613 prints, 613 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:40 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 860 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 580.000 sec, stop: 605.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:40 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 860 prints, 860 matches in 2.00 ms 
+
+Sep 23, 2026 6:43:40 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 871 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 600.000 sec, stop: 625.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:40 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 871 prints, 871 matches in 2.00 ms 
+
+Sep 23, 2026 6:43:40 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 775 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 620.000 sec, stop: 645.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:40 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 775 prints, 775 matches in 2.00 ms 
+
+Sep 23, 2026 6:43:40 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 950 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 640.000 sec, stop: 665.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:40 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 950 prints, 950 matches in 2.00 ms 
+
+Sep 23, 2026 6:43:40 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 981 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 660.000 sec, stop: 685.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:40 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 979 prints, 979 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:40 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1113 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 680.000 sec, stop: 705.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:40 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1111 prints, 1111 matches in 2.00 ms 
+
+Sep 23, 2026 6:43:40 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1724 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 700.000 sec, stop: 725.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:40 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1720 prints, 1720 matches in 3.00 ms 
+
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1273 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 720.000 sec, stop: 745.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1272 prints, 1272 matches in 2.00 ms 
+
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1547 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 740.000 sec, stop: 765.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1533 prints, 1533 matches in 2.00 ms 
+
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1578 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 760.000 sec, stop: 785.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1575 prints, 1575 matches in 2.00 ms 
+
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1659 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 780.000 sec, stop: 805.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1658 prints, 1658 matches in 2.00 ms 
+
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 2331 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 800.000 sec, stop: 825.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 2321 prints, 2321 matches in 2.00 ms 
+
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 2168 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 820.000 sec, stop: 845.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 2115 prints, 2115 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 752 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 840.000 sec, stop: 865.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 752 prints, 752 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 621 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 860.000 sec, stop: 885.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 621 prints, 621 matches in 964.58 micros 
+
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 686 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 880.000 sec, stop: 905.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 686 prints, 686 matches in 991.16 micros 
+
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 458 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 900.000 sec, stop: 925.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 458 prints, 458 matches in 688.85 micros 
+
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 472 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 920.000 sec, stop: 945.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 472 prints, 472 matches in 711.40 micros 
+
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 533 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 940.000 sec, stop: 965.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 533 prints, 533 matches in 770.51 micros 
+
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 699 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 960.000 sec, stop: 985.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 698 prints, 698 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 879 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 980.000 sec, stop: 1005.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 879 prints, 879 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 786 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 1000.000 sec, stop: 1025.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 786 prints, 786 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 673 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 1020.000 sec, stop: 1045.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 673 prints, 673 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 708 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 1040.000 sec, stop: 1065.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 705 prints, 705 matches in 989.84 micros 
+
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 771 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 1060.000 sec, stop: 1085.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 770 prints, 770 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1078 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 1080.000 sec, stop: 1105.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1074 prints, 1074 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 774 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 1100.000 sec, stop: 1125.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 774 prints, 774 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 858 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 1120.000 sec, stop: 1145.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 856 prints, 856 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1157 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 1140.000 sec, stop: 1165.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1152 prints, 1152 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1181 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 1160.000 sec, stop: 1185.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1176 prints, 1176 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 732 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 1180.000 sec, stop: 1205.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 713 prints, 713 matches in 947.97 micros 
+
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 798 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 1200.000 sec, stop: 1225.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 777 prints, 777 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 786 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 1220.000 sec, stop: 1245.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 781 prints, 781 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 764 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 1240.000 sec, stop: 1265.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 762 prints, 762 matches in 1000.10 micros 
+
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 767 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 1260.000 sec, stop: 1285.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 765 prints, 765 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 461 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 1280.000 sec, stop: 1305.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 451 prints, 451 matches in 626.46 micros 
+
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 934 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 1300.000 sec, stop: 1325.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 934 prints, 934 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 910 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 1320.000 sec, stop: 1345.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 910 prints, 910 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 735 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 1340.000 sec, stop: 1365.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 735 prints, 735 matches in 927.78 micros 
+
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 839 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 1360.000 sec, stop: 1385.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 839 prints, 839 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 866 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 1380.000 sec, stop: 1405.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 865 prints, 865 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 720 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 1400.000 sec, stop: 1425.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 719 prints, 719 matches in 991.92 micros 
+
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 462 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 1420.000 sec, stop: 1445.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:41 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 461 prints, 461 matches in 604.14 micros 
+
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 513 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 1440.000 sec, stop: 1465.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 513 prints, 513 matches in 720.96 micros 
+
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 325 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 1460.000 sec, stop: 1485.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 325 prints, 325 matches in 470.85 micros 
+
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 583 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 1480.000 sec, stop: 1505.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 583 prints, 583 matches in 901.60 micros 
+
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 579 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 1500.000 sec, stop: 1525.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 579 prints, 579 matches in 758.65 micros 
+
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 718 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 1520.000 sec, stop: 1545.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 718 prints, 718 matches in 844.73 micros 
+
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 540 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 1540.000 sec, stop: 1565.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 539 prints, 539 matches in 703.11 micros 
+
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 504 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 1560.000 sec, stop: 1585.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 504 prints, 504 matches in 682.11 micros 
+
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 717 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 1580.000 sec, stop: 1605.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 716 prints, 716 matches in 887.62 micros 
+
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 429 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 1600.000 sec, stop: 1625.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 429 prints, 429 matches in 562.69 micros 
+
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 534 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 1620.000 sec, stop: 1645.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 534 prints, 534 matches in 723.66 micros 
+
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 429 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 1640.000 sec, stop: 1665.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 429 prints, 429 matches in 579.27 micros 
+
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 594 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 1660.000 sec, stop: 1685.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 592 prints, 592 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 803 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 1680.000 sec, stop: 1705.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 802 prints, 802 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 873 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 1700.000 sec, stop: 1725.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 872 prints, 872 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 934 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 1720.000 sec, stop: 1745.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 934 prints, 934 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 679 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 1740.000 sec, stop: 1765.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 666 prints, 666 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 567 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 1760.000 sec, stop: 1785.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 567 prints, 567 matches in 818.11 micros 
+
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1038 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 1780.000 sec, stop: 1805.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1038 prints, 1038 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 568 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 1800.000 sec, stop: 1825.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 568 prints, 568 matches in 818.57 micros 
+
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1147 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 1820.000 sec, stop: 1845.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1147 prints, 1147 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 824 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 1840.000 sec, stop: 1865.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 824 prints, 824 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 688 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 1860.000 sec, stop: 1885.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 688 prints, 688 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 244 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 1880.000 sec, stop: 1905.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 244 prints, 244 matches in 509.98 micros 
+
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 517 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 1900.000 sec, stop: 1925.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 517 prints, 517 matches in 803.19 micros 
+
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 531 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 1920.000 sec, stop: 1945.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 531 prints, 531 matches in 725.08 micros 
+
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 344 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 1940.000 sec, stop: 1965.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 344 prints, 344 matches in 538.78 micros 
+
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 447 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 1960.000 sec, stop: 1985.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 447 prints, 447 matches in 618.04 micros 
+
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 354 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 1980.000 sec, stop: 2005.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 354 prints, 354 matches in 501.55 micros 
+
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 287 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 2000.000 sec, stop: 2025.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 287 prints, 287 matches in 400.20 micros 
+
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 510 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 2020.000 sec, stop: 2045.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 510 prints, 510 matches in 691.92 micros 
+
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 438 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 2040.000 sec, stop: 2065.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 438 prints, 438 matches in 601.75 micros 
+
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 528 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 2060.000 sec, stop: 2085.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 528 prints, 528 matches in 699.13 micros 
+
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 334 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 2080.000 sec, stop: 2105.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 334 prints, 334 matches in 464.36 micros 
+
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 345 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 2100.000 sec, stop: 2125.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 345 prints, 345 matches in 489.07 micros 
+
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 236 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 2120.000 sec, stop: 2145.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 236 prints, 236 matches in 356.41 micros 
+
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 334 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 2140.000 sec, stop: 2165.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:42 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 334 prints, 334 matches in 496.73 micros 
+
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 523 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 2160.000 sec, stop: 2185.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 522 prints, 522 matches in 725.53 micros 
+
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 930 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 2180.000 sec, stop: 2205.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 928 prints, 928 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1075 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 2200.000 sec, stop: 2225.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1073 prints, 1073 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 488 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 2220.000 sec, stop: 2245.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 488 prints, 488 matches in 706.81 micros 
+
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 625 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 2240.000 sec, stop: 2265.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 625 prints, 625 matches in 789.59 micros 
+
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 794 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 2260.000 sec, stop: 2285.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 792 prints, 792 matches in 940.21 micros 
+
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 906 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 2280.000 sec, stop: 2305.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 906 prints, 906 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1488 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 2300.000 sec, stop: 2325.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1486 prints, 1486 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1020 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 2320.000 sec, stop: 2345.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1020 prints, 1020 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 549 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 2340.000 sec, stop: 2365.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 547 prints, 547 matches in 642.20 micros 
+
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 509 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 2360.000 sec, stop: 2385.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 509 prints, 509 matches in 622.57 micros 
+
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 814 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 2380.000 sec, stop: 2405.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 812 prints, 812 matches in 959.93 micros 
+
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 863 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 2400.000 sec, stop: 2425.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 862 prints, 862 matches in 995.20 micros 
+
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 636 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 2420.000 sec, stop: 2445.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 635 prints, 635 matches in 748.06 micros 
+
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 654 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 2440.000 sec, stop: 2465.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 653 prints, 653 matches in 759.95 micros 
+
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 526 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 2460.000 sec, stop: 2485.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 526 prints, 526 matches in 638.55 micros 
+
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 516 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 2480.000 sec, stop: 2505.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 515 prints, 515 matches in 647.84 micros 
+
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 633 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 2500.000 sec, stop: 2525.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 633 prints, 633 matches in 834.88 micros 
+
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 596 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 2520.000 sec, stop: 2545.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 596 prints, 596 matches in 805.39 micros 
+
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 606 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 2540.000 sec, stop: 2565.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 606 prints, 606 matches in 809.03 micros 
+
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 517 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 2560.000 sec, stop: 2585.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 517 prints, 517 matches in 632.80 micros 
+
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 417 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 2580.000 sec, stop: 2605.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 417 prints, 417 matches in 555.01 micros 
+
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 689 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 2600.000 sec, stop: 2625.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 689 prints, 689 matches in 821.83 micros 
+
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 573 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 2620.000 sec, stop: 2645.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 572 prints, 572 matches in 699.14 micros 
+
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 416 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 2640.000 sec, stop: 2665.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 416 prints, 416 matches in 553.25 micros 
+
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 413 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 2660.000 sec, stop: 2685.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 413 prints, 413 matches in 535.52 micros 
+
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 429 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 2680.000 sec, stop: 2705.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 429 prints, 429 matches in 565.20 micros 
+
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 477 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 2700.000 sec, stop: 2725.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 477 prints, 477 matches in 569.45 micros 
+
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1242 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 2720.000 sec, stop: 2745.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1238 prints, 1238 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1404 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 2740.000 sec, stop: 2765.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1398 prints, 1398 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1061 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 2760.000 sec, stop: 2785.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1056 prints, 1056 matches in 968.74 micros 
+
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1199 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 2780.000 sec, stop: 2805.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1192 prints, 1192 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 722 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 2800.000 sec, stop: 2825.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 722 prints, 722 matches in 778.55 micros 
+
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 568 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 2820.000 sec, stop: 2845.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 568 prints, 568 matches in 566.61 micros 
+
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1162 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 2840.000 sec, stop: 2865.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1155 prints, 1155 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1156 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 2860.000 sec, stop: 2885.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:43 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1150 prints, 1150 matches in 913.09 micros 
+
+Sep 23, 2026 6:43:44 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1858 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 2880.000 sec, stop: 2905.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:44 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1818 prints, 1818 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:44 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1321 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 2900.000 sec, stop: 2925.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:44 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1314 prints, 1314 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:44 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 728 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 2920.000 sec, stop: 2945.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:44 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 728 prints, 728 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:44 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 938 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 2940.000 sec, stop: 2965.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:44 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 938 prints, 938 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:44 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 693 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 2960.000 sec, stop: 2985.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:44 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 693 prints, 693 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:44 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 764 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 2980.000 sec, stop: 3005.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:44 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 764 prints, 764 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:44 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 750 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 3000.000 sec, stop: 3025.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:44 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 750 prints, 750 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:44 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 573 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 3020.000 sec, stop: 3045.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:44 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 573 prints, 573 matches in 784.20 micros 
+
+Sep 23, 2026 6:43:44 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 493 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 3040.000 sec, stop: 3065.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:44 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 493 prints, 493 matches in 683.28 micros 
+
+Sep 23, 2026 6:43:44 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 410 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 3060.000 sec, stop: 3085.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:44 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 408 prints, 408 matches in 486.56 micros 
+
+Sep 23, 2026 6:43:44 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 720 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 3080.000 sec, stop: 3105.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:44 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 719 prints, 719 matches in 850.51 micros 
+
+Sep 23, 2026 6:43:44 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 818 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 3100.000 sec, stop: 3125.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:44 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 817 prints, 817 matches in 998.52 micros 
+
+Sep 23, 2026 6:43:44 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 933 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 3120.000 sec, stop: 3145.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:44 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 932 prints, 932 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:44 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1090 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 3140.000 sec, stop: 3165.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:44 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1088 prints, 1088 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:44 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1296 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 3160.000 sec, stop: 3185.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:44 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1291 prints, 1291 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:44 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1029 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 3180.000 sec, stop: 3205.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:44 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1026 prints, 1026 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:44 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1026 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 3200.000 sec, stop: 3225.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:44 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1019 prints, 1019 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:44 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1082 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 3220.000 sec, stop: 3245.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:44 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1079 prints, 1079 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:44 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1192 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 3240.000 sec, stop: 3265.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:44 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1186 prints, 1186 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:44 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 736 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 3260.000 sec, stop: 3285.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:44 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 732 prints, 732 matches in 813.05 micros 
+
+Sep 23, 2026 6:43:44 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 981 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 3280.000 sec, stop: 3305.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:44 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 980 prints, 980 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:44 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1525 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 3300.000 sec, stop: 3325.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:44 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1524 prints, 1524 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:44 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1812 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 3320.000 sec, stop: 3345.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:44 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1810 prints, 1810 matches in 2.00 ms 
+
+Sep 23, 2026 6:43:44 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1514 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 3340.000 sec, stop: 3365.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:44 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1511 prints, 1511 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:44 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 812 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 3360.000 sec, stop: 3385.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:44 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 812 prints, 812 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:44 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 661 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 3380.000 sec, stop: 3405.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:44 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 661 prints, 661 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:44 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 750 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 3400.000 sec, stop: 3425.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:44 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 750 prints, 750 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:44 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 670 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 3420.000 sec, stop: 3445.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:44 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 670 prints, 670 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:45 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1414 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 3440.000 sec, stop: 3465.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:45 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1375 prints, 1375 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:45 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 564 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 3460.000 sec, stop: 3485.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:45 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 564 prints, 564 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:45 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 825 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 3480.000 sec, stop: 3505.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:45 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 825 prints, 825 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:45 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1006 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 3500.000 sec, stop: 3525.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:45 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1006 prints, 1006 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:45 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 597 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 3520.000 sec, stop: 3545.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:45 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 597 prints, 597 matches in 918.48 micros 
+
+Sep 23, 2026 6:43:45 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 752 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 3540.000 sec, stop: 3565.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:45 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 752 prints, 752 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:45 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 797 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 3560.000 sec, stop: 3585.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:45 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 797 prints, 797 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:45 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1673 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 3580.000 sec, stop: 3605.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:45 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1663 prints, 1663 matches in 2.00 ms 
+
+Sep 23, 2026 6:43:45 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1147 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 3600.000 sec, stop: 3625.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:45 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1147 prints, 1147 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:45 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 564 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 3620.000 sec, stop: 3645.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:45 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 563 prints, 563 matches in 768.55 micros 
+
+Sep 23, 2026 6:43:45 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1118 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 3640.000 sec, stop: 3665.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:45 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1117 prints, 1117 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:45 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1066 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 3660.000 sec, stop: 3685.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:45 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1066 prints, 1066 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:45 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1222 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 3680.000 sec, stop: 3705.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:45 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1221 prints, 1221 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:45 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 970 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 3700.000 sec, stop: 3725.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:45 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 970 prints, 970 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:45 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 874 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 3720.000 sec, stop: 3745.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:45 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 874 prints, 874 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:45 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1225 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 3740.000 sec, stop: 3765.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:45 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1224 prints, 1224 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:45 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1173 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 3760.000 sec, stop: 3785.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:45 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1172 prints, 1172 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:45 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1367 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 3780.000 sec, stop: 3805.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:45 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1365 prints, 1365 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:45 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1431 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 3800.000 sec, stop: 3825.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:45 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1424 prints, 1424 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:45 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 666 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 3820.000 sec, stop: 3845.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:45 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 666 prints, 666 matches in 673.32 micros 
+
+Sep 23, 2026 6:43:45 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 607 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 3840.000 sec, stop: 3865.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:45 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 607 prints, 607 matches in 703.37 micros 
+
+Sep 23, 2026 6:43:45 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 880 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 3860.000 sec, stop: 3885.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:45 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 880 prints, 880 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:45 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 998 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 3880.000 sec, stop: 3905.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:45 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 997 prints, 997 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:45 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 673 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 3900.000 sec, stop: 3925.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:45 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 673 prints, 673 matches in 769.93 micros 
+
+Sep 23, 2026 6:43:45 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 755 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 3920.000 sec, stop: 3945.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:45 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 754 prints, 754 matches in 852.72 micros 
+
+Sep 23, 2026 6:43:45 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 733 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 3940.000 sec, stop: 3965.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:45 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 733 prints, 733 matches in 829.23 micros 
+
+Sep 23, 2026 6:43:45 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 521 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 3960.000 sec, stop: 3985.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:45 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 521 prints, 521 matches in 587.52 micros 
+
+Sep 23, 2026 6:43:45 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 832 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 3980.000 sec, stop: 4005.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:45 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 832 prints, 832 matches in 950.22 micros 
+
+Sep 23, 2026 6:43:45 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 732 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 4000.000 sec, stop: 4025.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:45 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 732 prints, 732 matches in 834.41 micros 
+
+Sep 23, 2026 6:43:45 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 791 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 4020.000 sec, stop: 4045.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:45 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 791 prints, 791 matches in 897.48 micros 
+
+Sep 23, 2026 6:43:46 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 703 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 4040.000 sec, stop: 4065.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:46 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 703 prints, 703 matches in 795.10 micros 
+
+Sep 23, 2026 6:43:46 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 631 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 4060.000 sec, stop: 4085.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:46 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 631 prints, 631 matches in 734.96 micros 
+
+Sep 23, 2026 6:43:46 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 977 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 4080.000 sec, stop: 4105.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:46 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 977 prints, 977 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:46 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 859 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 4100.000 sec, stop: 4125.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:46 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 859 prints, 859 matches in 972.32 micros 
+
+Sep 23, 2026 6:43:46 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 769 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 4120.000 sec, stop: 4145.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:46 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 769 prints, 769 matches in 936.27 micros 
+
+Sep 23, 2026 6:43:46 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 565 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 4140.000 sec, stop: 4165.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:46 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 565 prints, 565 matches in 651.99 micros 
+
+Sep 23, 2026 6:43:46 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 686 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 4160.000 sec, stop: 4185.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:46 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 686 prints, 686 matches in 800.28 micros 
+
+Sep 23, 2026 6:43:46 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 863 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 4180.000 sec, stop: 4205.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:46 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 863 prints, 863 matches in 980.16 micros 
+
+Sep 23, 2026 6:43:46 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 628 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 4200.000 sec, stop: 4225.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:46 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 628 prints, 628 matches in 710.32 micros 
+
+Sep 23, 2026 6:43:46 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 909 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 4220.000 sec, stop: 4245.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:46 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 909 prints, 909 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:46 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 775 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 4240.000 sec, stop: 4265.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:46 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 775 prints, 775 matches in 885.56 micros 
+
+Sep 23, 2026 6:43:46 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 724 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 4260.000 sec, stop: 4285.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:46 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 724 prints, 724 matches in 834.83 micros 
+
+Sep 23, 2026 6:43:46 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 583 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 4280.000 sec, stop: 4305.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:46 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 583 prints, 583 matches in 661.11 micros 
+
+Sep 23, 2026 6:43:46 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 658 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 4300.000 sec, stop: 4325.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:46 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 658 prints, 658 matches in 750.79 micros 
+
+Sep 23, 2026 6:43:46 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 771 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 4320.000 sec, stop: 4345.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:46 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 771 prints, 771 matches in 906.19 micros 
+
+Sep 23, 2026 6:43:46 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 699 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 4340.000 sec, stop: 4365.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:46 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 699 prints, 699 matches in 791.98 micros 
+
+Sep 23, 2026 6:43:46 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 508 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 4360.000 sec, stop: 4385.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:46 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 508 prints, 508 matches in 586.88 micros 
+
+Sep 23, 2026 6:43:46 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 769 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 4380.000 sec, stop: 4405.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:46 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 769 prints, 769 matches in 974.52 micros 
+
+Sep 23, 2026 6:43:46 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 783 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 4400.000 sec, stop: 4425.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:46 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 783 prints, 783 matches in 945.40 micros 
+
+Sep 23, 2026 6:43:46 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 830 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 4420.000 sec, stop: 4445.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:46 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 830 prints, 830 matches in 966.44 micros 
+
+Sep 23, 2026 6:43:46 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 828 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 4440.000 sec, stop: 4465.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:46 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 828 prints, 828 matches in 962.10 micros 
+
+Sep 23, 2026 6:43:46 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 632 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 4460.000 sec, stop: 4485.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:46 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 632 prints, 632 matches in 698.87 micros 
+
+Sep 23, 2026 6:43:46 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 726 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 4480.000 sec, stop: 4505.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:46 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 726 prints, 726 matches in 833.58 micros 
+
+Sep 23, 2026 6:43:46 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 727 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 4500.000 sec, stop: 4525.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:46 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 727 prints, 727 matches in 860.86 micros 
+
+Sep 23, 2026 6:43:46 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 680 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 4520.000 sec, stop: 4545.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:46 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 680 prints, 680 matches in 802.33 micros 
+
+Sep 23, 2026 6:43:46 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 606 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 4540.000 sec, stop: 4565.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:46 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 606 prints, 606 matches in 730.83 micros 
+
+Sep 23, 2026 6:43:46 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 692 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 4560.000 sec, stop: 4585.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:46 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 692 prints, 692 matches in 807.37 micros 
+
+Sep 23, 2026 6:43:46 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 788 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 4580.000 sec, stop: 4605.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:46 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 788 prints, 788 matches in 903.46 micros 
+
+Sep 23, 2026 6:43:46 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 619 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 4600.000 sec, stop: 4625.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:46 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 619 prints, 619 matches in 738.04 micros 
+
+Sep 23, 2026 6:43:46 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 651 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 4620.000 sec, stop: 4645.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:46 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 651 prints, 651 matches in 756.35 micros 
+
+Sep 23, 2026 6:43:46 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 592 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 4640.000 sec, stop: 4665.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:46 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 592 prints, 592 matches in 706.67 micros 
+
+Sep 23, 2026 6:43:46 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 745 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 4660.000 sec, stop: 4685.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:46 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 740 prints, 740 matches in 951.04 micros 
+
+Sep 23, 2026 6:43:47 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 752 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 4680.000 sec, stop: 4705.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:47 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 744 prints, 744 matches in 936.60 micros 
+
+Sep 23, 2026 6:43:47 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 710 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 4700.000 sec, stop: 4725.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:47 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 700 prints, 700 matches in 833.41 micros 
+
+Sep 23, 2026 6:43:47 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 773 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 4720.000 sec, stop: 4745.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:47 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 759 prints, 759 matches in 882.40 micros 
+
+Sep 23, 2026 6:43:47 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 779 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 4740.000 sec, stop: 4765.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:47 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 765 prints, 765 matches in 893.53 micros 
+
+Sep 23, 2026 6:43:47 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 748 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 4760.000 sec, stop: 4785.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:47 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 723 prints, 723 matches in 863.45 micros 
+
+Sep 23, 2026 6:43:47 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 742 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 4780.000 sec, stop: 4805.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:47 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 728 prints, 728 matches in 910.62 micros 
+
+Sep 23, 2026 6:43:47 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 787 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 4800.000 sec, stop: 4825.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:47 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 785 prints, 785 matches in 951.11 micros 
+
+Sep 23, 2026 6:43:47 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 768 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 4820.000 sec, stop: 4845.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:47 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 768 prints, 768 matches in 905.82 micros 
+
+Sep 23, 2026 6:43:47 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 791 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 4840.000 sec, stop: 4865.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:47 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 791 prints, 791 matches in 933.42 micros 
+
+Sep 23, 2026 6:43:47 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 528 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 4860.000 sec, stop: 4885.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:47 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 528 prints, 528 matches in 638.35 micros 
+
+Sep 23, 2026 6:43:47 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 569 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 4880.000 sec, stop: 4905.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:47 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 569 prints, 569 matches in 719.12 micros 
+
+Sep 23, 2026 6:43:47 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 777 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 4900.000 sec, stop: 4925.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:47 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 777 prints, 777 matches in 944.38 micros 
+
+Sep 23, 2026 6:43:47 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 881 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 4920.000 sec, stop: 4945.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:47 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 881 prints, 881 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:47 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1068 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 4940.000 sec, stop: 4965.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:47 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1068 prints, 1068 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:47 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 518 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 4960.000 sec, stop: 4985.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:47 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 518 prints, 518 matches in 603.87 micros 
+
+Sep 23, 2026 6:43:47 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 582 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 4980.000 sec, stop: 5005.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:47 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 582 prints, 582 matches in 696.59 micros 
+
+Sep 23, 2026 6:43:47 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 732 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 5000.000 sec, stop: 5025.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:47 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 732 prints, 732 matches in 837.29 micros 
+
+Sep 23, 2026 6:43:47 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 610 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 5020.000 sec, stop: 5045.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:47 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 610 prints, 610 matches in 750.10 micros 
+
+Sep 23, 2026 6:43:47 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 582 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 5040.000 sec, stop: 5065.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:47 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 582 prints, 582 matches in 670.63 micros 
+
+Sep 23, 2026 6:43:47 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 786 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 5060.000 sec, stop: 5085.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:47 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 786 prints, 786 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:47 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 806 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 5080.000 sec, stop: 5105.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:47 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 806 prints, 806 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:47 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 639 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 5100.000 sec, stop: 5125.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:47 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 639 prints, 639 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:47 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 523 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 5120.000 sec, stop: 5145.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:47 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 523 prints, 523 matches in 729.29 micros 
+
+Sep 23, 2026 6:43:47 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 593 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 5140.000 sec, stop: 5165.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:47 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 569 prints, 569 matches in 679.60 micros 
+
+Sep 23, 2026 6:43:47 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 802 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 5160.000 sec, stop: 5185.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:47 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 789 prints, 789 matches in 929.09 micros 
+
+Sep 23, 2026 6:43:47 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 841 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 5180.000 sec, stop: 5205.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:47 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 840 prints, 840 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:47 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 797 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 5200.000 sec, stop: 5225.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:47 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 792 prints, 792 matches in 950.41 micros 
+
+Sep 23, 2026 6:43:47 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1009 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 5220.000 sec, stop: 5245.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:47 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 946 prints, 946 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:47 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 802 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 5240.000 sec, stop: 5265.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:47 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 782 prints, 782 matches in 767.22 micros 
+
+Sep 23, 2026 6:43:47 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 996 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 5260.000 sec, stop: 5285.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:47 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 995 prints, 995 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:47 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 602 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 5280.000 sec, stop: 5305.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:47 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 602 prints, 602 matches in 704.71 micros 
+
+Sep 23, 2026 6:43:47 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 855 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 5300.000 sec, stop: 5325.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:47 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 844 prints, 844 matches in 968.30 micros 
+
+Sep 23, 2026 6:43:48 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 711 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 5320.000 sec, stop: 5345.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:48 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 707 prints, 707 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:48 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 631 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 5340.000 sec, stop: 5365.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:48 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 631 prints, 631 matches in 839.50 micros 
+
+Sep 23, 2026 6:43:48 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 929 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 5360.000 sec, stop: 5385.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:48 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 929 prints, 929 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:48 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 756 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 5380.000 sec, stop: 5405.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:48 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 756 prints, 756 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:48 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 611 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 5400.000 sec, stop: 5425.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:48 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 611 prints, 611 matches in 807.58 micros 
+
+Sep 23, 2026 6:43:48 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 759 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 5420.000 sec, stop: 5445.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:48 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 759 prints, 759 matches in 886.31 micros 
+
+Sep 23, 2026 6:43:48 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 710 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 5440.000 sec, stop: 5465.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:48 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 710 prints, 710 matches in 859.27 micros 
+
+Sep 23, 2026 6:43:48 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 691 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 5460.000 sec, stop: 5485.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:48 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 691 prints, 691 matches in 876.56 micros 
+
+Sep 23, 2026 6:43:48 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 946 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 5480.000 sec, stop: 5505.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:48 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 941 prints, 941 matches in 825.69 micros 
+
+Sep 23, 2026 6:43:48 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 548 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 5500.000 sec, stop: 5525.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:48 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 545 prints, 545 matches in 664.67 micros 
+
+Sep 23, 2026 6:43:48 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 488 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 5520.000 sec, stop: 5545.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:48 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 487 prints, 487 matches in 585.92 micros 
+
+Sep 23, 2026 6:43:48 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 369 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 5540.000 sec, stop: 5565.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:48 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 369 prints, 369 matches in 465.57 micros 
+
+Sep 23, 2026 6:43:48 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 461 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 5560.000 sec, stop: 5585.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:48 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 461 prints, 461 matches in 583.31 micros 
+
+Sep 23, 2026 6:43:48 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 312 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 5580.000 sec, stop: 5605.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:48 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 312 prints, 312 matches in 404.59 micros 
+
+Sep 23, 2026 6:43:48 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 523 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 5600.000 sec, stop: 5625.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:48 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 522 prints, 522 matches in 635.46 micros 
+
+Sep 23, 2026 6:43:48 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 459 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 5620.000 sec, stop: 5645.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:48 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 458 prints, 458 matches in 587.86 micros 
+
+Sep 23, 2026 6:43:48 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 624 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 5640.000 sec, stop: 5665.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:48 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 622 prints, 622 matches in 763.39 micros 
+
+Sep 23, 2026 6:43:48 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 915 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 5660.000 sec, stop: 5685.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:48 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 914 prints, 914 matches in 752.91 micros 
+
+Sep 23, 2026 6:43:48 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1174 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 5680.000 sec, stop: 5705.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:48 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1172 prints, 1172 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:48 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 405 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 5700.000 sec, stop: 5725.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:48 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 405 prints, 405 matches in 556.05 micros 
+
+Sep 23, 2026 6:43:48 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 507 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 5720.000 sec, stop: 5745.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:48 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 507 prints, 507 matches in 654.07 micros 
+
+Sep 23, 2026 6:43:48 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 707 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 5740.000 sec, stop: 5765.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:48 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 707 prints, 707 matches in 925.51 micros 
+
+Sep 23, 2026 6:43:48 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 717 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 5760.000 sec, stop: 5785.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:48 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 717 prints, 717 matches in 931.19 micros 
+
+Sep 23, 2026 6:43:48 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 656 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 5780.000 sec, stop: 5805.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:48 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 656 prints, 656 matches in 775.07 micros 
+
+Sep 23, 2026 6:43:48 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 822 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 5800.000 sec, stop: 5825.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:48 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 822 prints, 822 matches in 980.60 micros 
+
+Sep 23, 2026 6:43:48 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 717 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 5820.000 sec, stop: 5845.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:48 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 717 prints, 717 matches in 805.59 micros 
+
+Sep 23, 2026 6:43:48 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 685 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 5840.000 sec, stop: 5865.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:48 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 685 prints, 685 matches in 798.23 micros 
+
+Sep 23, 2026 6:43:48 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 660 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 5860.000 sec, stop: 5885.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:48 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 660 prints, 660 matches in 822.82 micros 
+
+Sep 23, 2026 6:43:48 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 495 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 5880.000 sec, stop: 5905.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:48 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 495 prints, 495 matches in 625.77 micros 
+
+Sep 23, 2026 6:43:48 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 501 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 5900.000 sec, stop: 5925.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:48 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 500 prints, 500 matches in 629.63 micros 
+
+Sep 23, 2026 6:43:48 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 660 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 5920.000 sec, stop: 5945.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:48 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 660 prints, 660 matches in 761.72 micros 
+
+Sep 23, 2026 6:43:48 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1097 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 5940.000 sec, stop: 5965.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:48 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1050 prints, 1050 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:49 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 888 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 5960.000 sec, stop: 5985.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:49 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 887 prints, 887 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:49 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1075 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 5980.000 sec, stop: 6005.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:49 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1074 prints, 1074 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:49 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 921 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 6000.000 sec, stop: 6025.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:49 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 917 prints, 917 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:49 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 984 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 6020.000 sec, stop: 6045.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:49 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 984 prints, 984 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:49 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1201 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 6040.000 sec, stop: 6065.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:49 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1197 prints, 1197 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:49 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1226 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 6060.000 sec, stop: 6085.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:49 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1225 prints, 1225 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:49 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 540 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 6080.000 sec, stop: 6105.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:49 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 540 prints, 540 matches in 567.66 micros 
+
+Sep 23, 2026 6:43:49 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 444 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 6100.000 sec, stop: 6125.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:49 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 444 prints, 444 matches in 515.48 micros 
+
+Sep 23, 2026 6:43:49 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 522 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 6120.000 sec, stop: 6145.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:49 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 520 prints, 520 matches in 633.22 micros 
+
+Sep 23, 2026 6:43:49 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 629 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 6140.000 sec, stop: 6165.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:49 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 629 prints, 629 matches in 783.79 micros 
+
+Sep 23, 2026 6:43:49 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 437 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 6160.000 sec, stop: 6185.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:49 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 437 prints, 437 matches in 536.69 micros 
+
+Sep 23, 2026 6:43:49 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 549 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 6180.000 sec, stop: 6205.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:49 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 549 prints, 549 matches in 679.01 micros 
+
+Sep 23, 2026 6:43:49 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 589 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 6200.000 sec, stop: 6225.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:49 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 589 prints, 589 matches in 805.48 micros 
+
+Sep 23, 2026 6:43:49 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 518 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 6220.000 sec, stop: 6245.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:49 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 516 prints, 516 matches in 663.75 micros 
+
+Sep 23, 2026 6:43:49 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 741 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 6240.000 sec, stop: 6265.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:49 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 740 prints, 740 matches in 914.13 micros 
+
+Sep 23, 2026 6:43:49 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 885 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 6260.000 sec, stop: 6285.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:49 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 885 prints, 885 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:49 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 881 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 6280.000 sec, stop: 6305.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:49 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 881 prints, 881 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:49 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 807 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 6300.000 sec, stop: 6325.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:49 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 807 prints, 807 matches in 989.03 micros 
+
+Sep 23, 2026 6:43:49 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 941 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 6320.000 sec, stop: 6345.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:49 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 941 prints, 941 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:49 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 919 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 6340.000 sec, stop: 6365.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:49 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 918 prints, 918 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:49 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 905 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 6360.000 sec, stop: 6385.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:49 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 905 prints, 905 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:49 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1100 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 6380.000 sec, stop: 6405.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:49 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1098 prints, 1098 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:49 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1007 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 6400.000 sec, stop: 6425.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:49 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1007 prints, 1007 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:49 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1967 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 6420.000 sec, stop: 6445.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:49 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1963 prints, 1963 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:49 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1379 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 6440.000 sec, stop: 6465.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:49 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1375 prints, 1375 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:49 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1012 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 6460.000 sec, stop: 6485.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:49 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1010 prints, 1010 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:49 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1274 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 6480.000 sec, stop: 6505.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:49 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1270 prints, 1270 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:49 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 854 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 6500.000 sec, stop: 6525.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:49 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 853 prints, 853 matches in 999.05 micros 
+
+Sep 23, 2026 6:43:49 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1137 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 6520.000 sec, stop: 6545.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:49 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1133 prints, 1133 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:49 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1003 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 6540.000 sec, stop: 6565.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:49 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1000 prints, 1000 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:50 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1218 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 6560.000 sec, stop: 6585.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:50 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1218 prints, 1218 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:50 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1578 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 6580.000 sec, stop: 6605.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:50 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1575 prints, 1575 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:50 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1335 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 6600.000 sec, stop: 6625.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:50 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1331 prints, 1331 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:50 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 585 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 6620.000 sec, stop: 6645.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:50 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 585 prints, 585 matches in 669.55 micros 
+
+Sep 23, 2026 6:43:50 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 544 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 6640.000 sec, stop: 6665.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:50 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 544 prints, 544 matches in 653.64 micros 
+
+Sep 23, 2026 6:43:50 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 889 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 6660.000 sec, stop: 6685.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:50 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 889 prints, 889 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:50 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 744 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 6680.000 sec, stop: 6705.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:50 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 744 prints, 744 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:50 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 568 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 6700.000 sec, stop: 6725.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:50 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 568 prints, 568 matches in 751.32 micros 
+
+Sep 23, 2026 6:43:50 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 491 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 6720.000 sec, stop: 6745.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:50 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 491 prints, 491 matches in 644.13 micros 
+
+Sep 23, 2026 6:43:50 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 562 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 6740.000 sec, stop: 6765.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:50 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 562 prints, 562 matches in 688.02 micros 
+
+Sep 23, 2026 6:43:50 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 391 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 6760.000 sec, stop: 6785.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:50 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 391 prints, 391 matches in 478.85 micros 
+
+Sep 23, 2026 6:43:50 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 569 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 6780.000 sec, stop: 6805.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:50 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 568 prints, 568 matches in 661.60 micros 
+
+Sep 23, 2026 6:43:50 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 864 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 6800.000 sec, stop: 6825.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:50 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 862 prints, 862 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:50 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1201 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 6820.000 sec, stop: 6845.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:50 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1197 prints, 1197 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:50 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 897 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 6840.000 sec, stop: 6865.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:50 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 897 prints, 897 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:50 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 525 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 6860.000 sec, stop: 6885.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:50 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 525 prints, 525 matches in 645.46 micros 
+
+Sep 23, 2026 6:43:50 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1281 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 6880.000 sec, stop: 6905.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:50 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1281 prints, 1281 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:50 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1399 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 6900.000 sec, stop: 6925.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:50 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1397 prints, 1397 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:50 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 874 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 6920.000 sec, stop: 6945.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:50 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 874 prints, 874 matches in 915.76 micros 
+
+Sep 23, 2026 6:43:50 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 974 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 6940.000 sec, stop: 6965.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:50 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 971 prints, 971 matches in 971.37 micros 
+
+Sep 23, 2026 6:43:50 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 932 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 6960.000 sec, stop: 6985.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:50 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 932 prints, 932 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:50 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 943 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 6980.000 sec, stop: 7005.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:50 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 943 prints, 943 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:50 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 924 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 7000.000 sec, stop: 7025.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:50 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 923 prints, 923 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:50 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1008 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 7020.000 sec, stop: 7045.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:50 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1007 prints, 1007 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:50 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 860 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 7040.000 sec, stop: 7065.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:50 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 860 prints, 860 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:50 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 604 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 7060.000 sec, stop: 7085.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:50 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 604 prints, 604 matches in 809.72 micros 
+
+Sep 23, 2026 6:43:50 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 897 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 7080.000 sec, stop: 7105.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:50 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 896 prints, 896 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:50 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 680 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 7100.000 sec, stop: 7125.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:50 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 678 prints, 678 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:51 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 799 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 7120.000 sec, stop: 7145.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:51 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 787 prints, 787 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:51 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 860 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 7140.000 sec, stop: 7165.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:51 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 860 prints, 860 matches in 1.00 ms 
+
+Sep 23, 2026 6:43:51 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 768 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 7160.000 sec, stop: 7185.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:51 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 768 prints, 768 matches in 974.91 micros 
+
+Sep 23, 2026 6:43:51 AM be.panako.strategy.olaf.OlafStrategy toFingerprints
+INFO: Read 1242 cached fingerprints from file '/NHNHOME/WORKSPACE/26moe002_H/mhjin/panako_home_b/.panako/dbs/olaf_cache/20260106.tdb' (start: 7180.000 sec, stop: 7205.000 sec) for '/NHNHOME/WORKSPACE/26moe002_H/mhjin/interspeech2026/data_sample/MBC/20260106/mp3/20260106.mp3'
+Sep 23, 2026 6:43:51 AM be.panako.strategy.olaf.OlafStrategy query
+INFO: Query for 1241 prints, 1241 matches in 1.00 ms 
+
