@@ -93,26 +93,35 @@ def find_high_scores_in_clusters(data, gap_threshold):
 
 
 def main(input_file, score_threshold, opening_filter, gap_threshold):
-    # Panako CSV 형식 처리 (세미콜론 구분자, 컬럼명 공백 제거, null 매칭 제거)
-    # 첫 줄이 "Processing N queries..." 이므로 'Index'로 시작하는 헤더 줄을 찾아 skip
     with open(input_file) as f:
-        lines = f.readlines()
-    header_idx = next(i for i, l in enumerate(lines) if l.strip().startswith('Index'))
-    data = pd.read_csv(input_file, sep=';', skiprows=header_idx)
-    data.columns = data.columns.str.strip()
-    data = data.rename(columns={
-        'Query path': 'Query Path',
-        'Match start (s)': 'Match Start',
-        'Match stop (s)': 'Match Stop',
-        'Match score': 'Match Score',
-        'Match path': 'Match path',
-        ' Match start (s)': 'Match Start',
-        ' Match stop (s)': 'Match Stop',
-        ' Match score': 'Match Score',
-        ' Match path': 'Match path',
-        'Query start (s)': '_query_start_direct',
-        ' Query start (s)': '_query_start_direct',
-    })
+        head = [next(f, "") for _ in range(3)]
+
+    if any(l.strip().startswith("Index") for l in head):
+        # panako 원본(raw) 출력 형식: 세미콜론 구분자, 'Processing N queries...' 다음
+        # 'Index'로 시작하는 헤더 줄이 있음 -> 그 줄까지 skip
+        with open(input_file) as f:
+            lines = f.readlines()
+        header_idx = next(i for i, l in enumerate(lines) if l.strip().startswith('Index'))
+        data = pd.read_csv(input_file, sep=';', skiprows=header_idx)
+        data.columns = data.columns.str.strip()
+        data = data.rename(columns={
+            'Query path': 'Query Path',
+            'Match start (s)': 'Match Start',
+            'Match stop (s)': 'Match Stop',
+            'Match score': 'Match Score',
+            'Match path': 'Match path',
+            ' Match start (s)': 'Match Start',
+            ' Match stop (s)': 'Match Stop',
+            ' Match score': 'Match Score',
+            ' Match path': 'Match path',
+            'Query start (s)': '_query_start_direct',
+            ' Query start (s)': '_query_start_direct',
+        })
+    else:
+        # seg-lookup.py가 만든, 이미 정리된 CSV 형식 (쉼표 구분, 헤더 skip 불필요)
+        data = pd.read_csv(input_file)
+        data = data.rename(columns={'Match Path': 'Match path'})
+
     data = data[data['Match path'].str.strip() != 'null']
     data = data.reset_index(drop=True)
 
@@ -139,9 +148,12 @@ def main(input_file, score_threshold, opening_filter, gap_threshold):
     print(f"   Score < {score_threshold} 제거: {before - len(data)}개 → {len(data)}개 남음")
 
     before = len(data)
-    data["_time_diff"] = abs(data["_query_start"] - data["Match Start"])
-    data = data[data["_time_diff"] <= CROSS_MATCH_THRESHOLD]
-    print(f"   교차매칭 필터 제거: {before - len(data)}개 → {len(data)}개 남음")
+    if any(l.strip().startswith("Index") for l in head):
+        data["_time_diff"] = abs(data["_query_start"] - data["Match Start"])
+        data = data[data["_time_diff"] <= CROSS_MATCH_THRESHOLD]
+        print(f"   교차매칭 필터 제거: {before - len(data)}개 → {len(data)}개 남음")
+    else:
+        print("   교차매칭 필터: 방식 A(ad_refs) 입력이라 스킵 (Match Start가 광고 원본 내 위치라 서로 다른 축이라 의미 없음)")
 
     if opening_filter > 0:
         before = len(data)
@@ -151,7 +163,8 @@ def main(input_file, score_threshold, opening_filter, gap_threshold):
     if len(data) == 0:
         print("⚠️ 남은 매칭이 없습니다.")
         out = os.path.splitext(input_file)[0] + "-ad-result.csv"
-        pd.DataFrame(columns=["Cluster ID", "Match Start", "Match Stop",
+        pd.DataFrame(columns=["Cluster ID", "Match path", "Query Start (Broadcast)",
+                               "Query Stop (Broadcast)", "Match Start", "Match Stop",
                                "Duration", "Match Score", "Query Path"]).to_csv(out, index=False)
         return
 
@@ -175,8 +188,13 @@ def main(input_file, score_threshold, opening_filter, gap_threshold):
     result = result.sort_values(by="_query_start")
     result["Duration"] = round(result["Match Stop"] - result["Match Start"], 2)
 
-    save_cols = ["Cluster ID", "Match Start", "Match Stop", "Duration",
-                 "Match Score", "Query Path"]
+    result = result.rename(columns={
+        "_query_start": "Query Start (Broadcast)",
+        "_query_stop":  "Query Stop (Broadcast)",
+    })
+
+    save_cols = ["Cluster ID", "Match path", "Query Start (Broadcast)", "Query Stop (Broadcast)",
+                 "Match Start", "Match Stop", "Duration", "Match Score", "Query Path"]
     result[save_cols].to_csv(ad_result_file, index=False)
 
     pd.DataFrame(cluster_info).to_csv(cluster_info_file, index=False)
